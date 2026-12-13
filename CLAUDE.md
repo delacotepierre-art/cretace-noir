@@ -23,7 +23,6 @@ npm run test:sim     # simulation de parité complète (4 000 combats par duel)
 npm run test:e2e     # test de fumée Playwright à 360 × 640 et 1024 × 640
 npm run lint         # ESLint + Prettier
 npm run build        # build statique dans dist/
-npm run deploy       # publication sur GitHub Pages
 ```
 
 ## Architecture (règles non négociables)

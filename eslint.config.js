@@ -2,7 +2,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['dist/', 'cretace-noir-pack/', 'test-results/', 'playwright-report/'] },
+  { ignores: ['dist/', 'test-results/', 'playwright-report/'] },
   js.configs.recommended,
   {
     languageOptions: { ecmaVersion: 'latest', sourceType: 'module' },

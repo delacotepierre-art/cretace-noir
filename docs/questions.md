@@ -2,34 +2,30 @@
 
 Points que les specs et le pack ne tranchent pas. Pour chacun, la lecture retenue en attendant la réponse de Pierre.
 
-## B1. Socle du projet
+## B1. Socle du projet (réponses de Pierre, 13 décembre 2026)
 
-### Q-B1-1. Où vit la racine du projet, et que devient `cretace-noir-pack/` ?
+### Q-B1-1. Racine du projet et `cretace-noir-pack/` — résolue
 
-`02_architecture.md`, §1 nomme la racine `cretace-noir-prototype/` ; le dépôt s'appelle `cretace-noir`. Le backlog demande de **copier** les specs dans `docs/`.
+- `cretace-noir-pack/` est supprimé. `docs/registres/` est déplacé dans `docs/`, sans `glossaire.md`, qui doublait `docs/specs/glossaire.md` (seuls des blancs différaient).
+- Le dépôt garde le nom `cretace-noir` ; `02_architecture.md` (§1 et §7) est corrigé en ce sens.
 
-- Lecture retenue : la racine du dépôt est la racine du projet. `CLAUDE.md`, `docs/specs/`, `docs/relais/` et le simulateur Python sont copiés ; `cretace-noir-pack/` n'est pas modifié.
-- Question : supprimer `cretace-noir-pack/` pour éviter deux copies qui divergent ? Si oui, où ranger `docs/registres/` (absent de l'arborescence, resté dans le pack) ?
-- Lié (B15) : le lien de playtest de `02_architecture.md`, §7 contient `cretace-noir-prototype`. Renommer le dépôt, ou garder `cretace-noir` ?
+### Q-B1-2. Arborescence — résolue
 
-### Q-B1-2. « L'arborescence est celle de §1 » : dossiers seuls, ou aussi les fichiers ?
+Les dossiers seuls en B1 ; les fichiers sont créés par leur récit.
 
-- Lecture retenue : B1 crée les dossiers (avec `.gitkeep`), `index.html` et un `src/main.js` vide. Les autres fichiers (`alea.js`, `donnees/*.json`, etc.) sont créés par leur récit.
+### Q-B1-3. `test:sim` et `deploy` — résolue
 
-### Q-B1-3. Les commandes `test:sim` et `deploy` de `CLAUDE.md`
+Le backlog l'emporte : pas de commande `deploy` (retirée de `CLAUDE.md`), déploiement par action GitHub en B15, pas de `test:sim` avant B8.
 
-`test:sim` dépend de `outils/simulation.js` (B8). Pour le déploiement, `CLAUDE.md` prévoit `npm run deploy`, alors que B15 et `02_architecture.md`, §7 prévoient une action GitHub à chaque fusion sur `main`.
+### Q-B1-4. Titre de la page — exception jusqu'en B9
 
-- Lecture retenue : les deux scripts ne sont pas créés en B1.
-- Question (B15) : faut-il un `npm run deploy` en plus de l'action GitHub ?
+Le titre « Crétacé Noir » reste dans `index.html` pour l'instant.
 
-### Q-B1-4. Titre de la page et règle « aucun texte en dur »
-
-`CLAUDE.md` veut tous les textes affichés dans `donnees/textes_combat.json`. Le titre d'onglet « Crétacé Noir » est écrit dans `index.html`.
-
-- Lecture retenue : le titre reste dans `index.html`.
+- **À faire en B9 :** le remplacer par une donnée de `donnees/textes_combat.json`.
 
 ## Dépendances ajoutées hors de la liste du pack
+
+Acceptées par Pierre le 13 décembre 2026.
 
 - `@eslint/js` : règles recommandées d'ESLint (configuration « flat »).
 - `globals` : déclare les variables globales de Node et du navigateur pour ESLint.
