@@ -7,7 +7,7 @@
 ## 1. Structure du dépôt
 
 ```
-cretace-noir-prototype/
+cretace-noir/
 ├── CLAUDE.md
 ├── package.json            # vite, vitest, eslint, prettier, @playwright/test
 ├── index.html
@@ -284,5 +284,5 @@ Le **tirage au sort de l'adversaire** (Q3) utilise un générateur séparé, à 
 
 - `npm run build` produit un site statique dans `dist/`.
 - Publication par GitHub Pages, via une action GitHub qui construit et publie à chaque fusion sur `main`.
-- Le lien de playtest est `https://<compte>.github.io/cretace-noir-prototype/?testeur=Tn&appareil=…`.
+- Le lien de playtest est `https://<compte>.github.io/cretace-noir/?testeur=Tn&appareil=…`.
 - Tester sur de vrais téléphones avant P.3 : un iPhone (Safari) et un Android (Chrome) au minimum.
