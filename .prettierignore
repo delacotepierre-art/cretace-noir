@@ -1,0 +1,7 @@
+dist
+test-results
+playwright-report
+package-lock.json
+cretace-noir-pack
+docs
+*.md
